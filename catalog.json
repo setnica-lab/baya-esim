@@ -1,0 +1,7442 @@
+{
+  "countries": {
+    "Albania": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.21,
+          "currency": "EUR",
+          "retail": 6.63
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.38,
+          "currency": "EUR",
+          "retail": 16.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 8.67,
+          "currency": "EUR",
+          "retail": 26.01
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 15.62,
+          "currency": "EUR",
+          "retail": 46.86
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 27.8,
+          "currency": "EUR",
+          "retail": 83.4
+        }
+      ],
+      "operator": {
+        "operator": "Vodafone Albania Sh.A",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Andorra": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 5.78,
+          "currency": "EUR",
+          "retail": 17.34
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 15.5,
+          "currency": "EUR",
+          "retail": 46.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 25.53,
+          "currency": "EUR",
+          "retail": 76.59
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 46.8,
+          "currency": "EUR",
+          "retail": 140.4
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 84.01,
+          "currency": "EUR",
+          "retail": 252.03
+        }
+      ],
+      "operator": {
+        "operator": "Servei de Telecommunicacion dAndorra",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Austria": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Hutchison Drei Austria GmbH",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Belarus": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 5.78,
+          "currency": "EUR",
+          "retail": 17.34
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 15.5,
+          "currency": "EUR",
+          "retail": 46.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 25.53,
+          "currency": "EUR",
+          "retail": 76.59
+        }
+      ],
+      "operator": {
+        "operator": "MDC VELCOM",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR2"
+      }
+    },
+    "Belgium": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Proximus-- Societe Anonyme de Droit Public (mobile)",
+        "tech": "2G|3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Bosnia And Herzegovina": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.9,
+          "currency": "EUR",
+          "retail": 8.7
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 6.32,
+          "currency": "EUR",
+          "retail": 18.96
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.4,
+          "currency": "EUR",
+          "retail": 28.2
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 14.54,
+          "currency": "EUR",
+          "retail": 43.62
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 23.69,
+          "currency": "EUR",
+          "retail": 71.07
+        }
+      ],
+      "operator": {
+        "operator": "BH Telecom-- Joint Stock Company",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Bulgaria": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Mobiltel EAD",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Croatia": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Hrvatski Telekom d.d.",
+        "tech": "2G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Czech Republic": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "T-Mobile Czech Republic A.S.",
+        "tech": "2G|4G|5G|NB-IOT",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Denmark": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.12,
+          "currency": "EUR",
+          "retail": 6.36
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 2.94,
+          "currency": "EUR",
+          "retail": 8.82
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.0,
+          "currency": "EUR",
+          "retail": 15.0
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.51,
+          "currency": "EUR",
+          "retail": 25.53
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.03,
+          "currency": "EUR",
+          "retail": 57.09
+        }
+      ],
+      "operator": {
+        "operator": "Hi3G",
+        "tech": "3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Estonia": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Estonia EMT",
+        "tech": "2G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Faroe Islands": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.09,
+          "currency": "EUR",
+          "retail": 3.27
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.47,
+          "currency": "EUR",
+          "retail": 7.41
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.41,
+          "currency": "EUR",
+          "retail": 10.23
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 9.02,
+          "currency": "EUR",
+          "retail": 27.06
+        }
+      ],
+      "operator": {
+        "operator": "Vodafone Faroe Islands",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Finland": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Telia Carrier Finland Oy",
+        "tech": "2G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "France": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "BOUYGUES TELECOM France",
+        "tech": "2G|3G|4G|5G|LTE-M|NB-IOT",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Germany": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Vodafone GmbH",
+        "tech": "2G|4G|5G|NB-IOT|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Gibraltar": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.97,
+          "currency": "EUR",
+          "retail": 8.91
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 8.08,
+          "currency": "EUR",
+          "retail": 24.24
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 12.74,
+          "currency": "EUR",
+          "retail": 38.22
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 22.38,
+          "currency": "EUR",
+          "retail": 67.14
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 39.37,
+          "currency": "EUR",
+          "retail": 118.11
+        }
+      ],
+      "operator": {
+        "operator": "Gibtelecom Ltd.",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Greece": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "COSMOTE",
+        "tech": "2G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Guernsey": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 4.16,
+          "currency": "EUR",
+          "retail": 12.48
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 11.86,
+          "currency": "EUR",
+          "retail": 35.58
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 18.36,
+          "currency": "EUR",
+          "retail": 55.08
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 34.02,
+          "currency": "EUR",
+          "retail": 102.06
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 63.39,
+          "currency": "EUR",
+          "retail": 190.17
+        }
+      ],
+      "operator": {
+        "operator": "Sure (Guernsey) Limited",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR2"
+      }
+    },
+    "Hungary": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Pannon GSM",
+        "tech": "2G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Iceland": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Syn hf",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Ireland": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.12,
+          "currency": "EUR",
+          "retail": 6.36
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 2.94,
+          "currency": "EUR",
+          "retail": 8.82
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.0,
+          "currency": "EUR",
+          "retail": 15.0
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.51,
+          "currency": "EUR",
+          "retail": 25.53
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.03,
+          "currency": "EUR",
+          "retail": 57.09
+        }
+      ],
+      "operator": {
+        "operator": "Hutchison 3G Ireland Ltd",
+        "tech": "2G|3G|4G|5G|NB-IOT|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR2"
+      }
+    },
+    "Isle of Man": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.09,
+          "currency": "EUR",
+          "retail": 3.27
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.47,
+          "currency": "EUR",
+          "retail": 7.41
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.41,
+          "currency": "EUR",
+          "retail": 10.23
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 9.02,
+          "currency": "EUR",
+          "retail": 27.06
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 20.2,
+          "currency": "EUR",
+          "retail": 60.6
+        }
+      ],
+      "operator": {
+        "operator": "Manx Telecom",
+        "tech": "2G|3G|4G|LTE-M",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Italy": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Vodafone Italia S.p.A",
+        "tech": "2G|4G|5G|NB-IOT|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Jersey": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 4.16,
+          "currency": "EUR",
+          "retail": 12.48
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 11.86,
+          "currency": "EUR",
+          "retail": 35.58
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 18.36,
+          "currency": "EUR",
+          "retail": 55.08
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 34.02,
+          "currency": "EUR",
+          "retail": 102.06
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 63.39,
+          "currency": "EUR",
+          "retail": 190.17
+        }
+      ],
+      "operator": {
+        "operator": "Jersey Airtel Limited",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR2"
+      }
+    },
+    "Kosovo": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.4,
+          "currency": "EUR",
+          "retail": 19.2
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 17.1,
+          "currency": "EUR",
+          "retail": 51.3
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 24.93,
+          "currency": "EUR",
+          "retail": 74.79
+        }
+      ],
+      "operator": {
+        "operator": "Monaco Telecom - Vala Kosova",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Latvia": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "BITE Latvija SIA",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Liechtenstein": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Salt (Liechtenstein) AG",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Lithuania": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "UAB Bite Lietuva",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Luxembourg": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Tango SA",
+        "tech": "2G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Macedonia": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.4,
+          "currency": "EUR",
+          "retail": 19.2
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 17.1,
+          "currency": "EUR",
+          "retail": 51.3
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 24.93,
+          "currency": "EUR",
+          "retail": 74.79
+        }
+      ],
+      "operator": {
+        "operator": "VIP Operator Dooel Skopje",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Malta": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Vodafone Malta Ltd.",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Moldova": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 0.71,
+          "currency": "EUR",
+          "retail": 2.13
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.0,
+          "currency": "EUR",
+          "retail": 6.0
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 2.96,
+          "currency": "EUR",
+          "retail": 8.88
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 6.0,
+          "currency": "EUR",
+          "retail": 18.0
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 12.0,
+          "currency": "EUR",
+          "retail": 36.0
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 30.0,
+          "currency": "EUR",
+          "retail": 90.0
+        }
+      ],
+      "operator": {
+        "operator": "Orange Moldova SA",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Monaco": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 9.62,
+          "currency": "EUR",
+          "retail": 28.86
+        }
+      ],
+      "operator": {
+        "operator": "Monaco Telecom International",
+        "tech": "3G|4G|5G|2G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Montenegro": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.03,
+          "currency": "EUR",
+          "retail": 6.09
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 3.98,
+          "currency": "EUR",
+          "retail": 11.94
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 5.72,
+          "currency": "EUR",
+          "retail": 17.16
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 8.64,
+          "currency": "EUR",
+          "retail": 25.92
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 13.82,
+          "currency": "EUR",
+          "retail": 41.46
+        }
+      ],
+      "operator": {
+        "operator": "Telecommunications Company MTEL d.o.o Podgorica",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Netherlands": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Vodafone Libertel BV",
+        "tech": "2G|4G|5G|NB-IOT|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Norway": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "ICE",
+        "tech": "4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Poland": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Polkomtel SP. Z O.O.",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Portugal": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "NOS Comunicacoes sa",
+        "tech": "2G|3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Romania": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Orange Romania SA",
+        "tech": "2G|3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Russia": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.08,
+          "currency": "EUR",
+          "retail": 6.24
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.9,
+          "currency": "EUR",
+          "retail": 17.7
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 8.5,
+          "currency": "EUR",
+          "retail": 25.5
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 15.0,
+          "currency": "EUR",
+          "retail": 45.0
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 29.0,
+          "currency": "EUR",
+          "retail": 87.0
+        }
+      ],
+      "operator": {
+        "operator": "PJSC Vimpel-Communication Vimpelcom",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Serbia": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.08,
+          "currency": "EUR",
+          "retail": 6.24
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.9,
+          "currency": "EUR",
+          "retail": 17.7
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 8.5,
+          "currency": "EUR",
+          "retail": 25.5
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 15.0,
+          "currency": "EUR",
+          "retail": 45.0
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 29.0,
+          "currency": "EUR",
+          "retail": 87.0
+        }
+      ],
+      "operator": {
+        "operator": "Telenor d.o.o. Beograd",
+        "tech": "2G|3G|4G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Slovakia": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Slovak Telekom as",
+        "tech": "2G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Slovenia": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Telemach-- sirokopasovne komunikacije d.o.o",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Spain": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.09,
+          "currency": "EUR",
+          "retail": 3.27
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.47,
+          "currency": "EUR",
+          "retail": 7.41
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.41,
+          "currency": "EUR",
+          "retail": 10.23
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 9.02,
+          "currency": "EUR",
+          "retail": 27.06
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 20.2,
+          "currency": "EUR",
+          "retail": 60.6
+        }
+      ],
+      "operator": {
+        "operator": "Telefonica de Espana S.A.U.",
+        "tech": "2G|3G|4G|5G|NB-IOT|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Sweden": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.12,
+          "currency": "EUR",
+          "retail": 6.36
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 2.94,
+          "currency": "EUR",
+          "retail": 8.82
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.0,
+          "currency": "EUR",
+          "retail": 15.0
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.51,
+          "currency": "EUR",
+          "retail": 25.53
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.03,
+          "currency": "EUR",
+          "retail": 57.09
+        }
+      ],
+      "operator": {
+        "operator": "Telia Sonera Mobile Networks AB",
+        "tech": "2G|4G|LTE-M",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Switzerland": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 0.62,
+          "currency": "EUR",
+          "retail": 1.86
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 1.78,
+          "currency": "EUR",
+          "retail": 5.34
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 2.7,
+          "currency": "EUR",
+          "retail": 8.1
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 4.92,
+          "currency": "EUR",
+          "retail": 14.76
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 9.18,
+          "currency": "EUR",
+          "retail": 27.54
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 25.0,
+          "currency": "EUR",
+          "retail": 75.0
+        }
+      ],
+      "operator": {
+        "operator": "Sunrise Communications AG",
+        "tech": "2G|4G|5G|LTE-M",
+        "lte": false,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Turkey": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 0.52,
+          "currency": "EUR",
+          "retail": 1.56
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 1.48,
+          "currency": "EUR",
+          "retail": 4.44
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 2.19,
+          "currency": "EUR",
+          "retail": 6.57
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 3.79,
+          "currency": "EUR",
+          "retail": 11.37
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 7.38,
+          "currency": "EUR",
+          "retail": 22.14
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.0,
+          "currency": "EUR",
+          "retail": 57.0
+        }
+      ],
+      "operator": {
+        "operator": "Turkcell Iletisim Hizmetleri A.S",
+        "tech": "2G|3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Ukraine": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.52,
+          "currency": "EUR",
+          "retail": 4.56
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 3.47,
+          "currency": "EUR",
+          "retail": 10.41
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 5.47,
+          "currency": "EUR",
+          "retail": 16.41
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 9.73,
+          "currency": "EUR",
+          "retail": 29.19
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 17.16,
+          "currency": "EUR",
+          "retail": 51.48
+        }
+      ],
+      "operator": {
+        "operator": "KYIVSTAR Private Joint Stock Company",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "United Kingdom": {
+      "region": "Europe",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.02,
+          "currency": "EUR",
+          "retail": 3.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.38,
+          "currency": "EUR",
+          "retail": 7.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.35,
+          "currency": "EUR",
+          "retail": 10.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.39,
+          "currency": "EUR",
+          "retail": 16.17
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 8.99,
+          "currency": "EUR",
+          "retail": 26.97
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 19.8,
+          "currency": "EUR",
+          "retail": 59.4
+        }
+      ],
+      "operator": {
+        "operator": "Telefonica UK Limited.",
+        "tech": "2G|3G|4G|LTE-M",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Bahrain": {
+      "region": "Middle East",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.42,
+          "currency": "EUR",
+          "retail": 7.26
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.38,
+          "currency": "EUR",
+          "retail": 16.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 7.88,
+          "currency": "EUR",
+          "retail": 23.64
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 13.3,
+          "currency": "EUR",
+          "retail": 39.9
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 25.61,
+          "currency": "EUR",
+          "retail": 76.83
+        }
+      ],
+      "operator": {
+        "operator": "VIVA Bahrain",
+        "tech": "2G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Iran": {
+      "region": "Middle East",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.86,
+          "currency": "EUR",
+          "retail": 20.58
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 19.5,
+          "currency": "EUR",
+          "retail": 58.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 30.2,
+          "currency": "EUR",
+          "retail": 90.6
+        }
+      ],
+      "operator": {
+        "operator": "Telecommunication Infrastructure Company (TIC)",
+        "tech": "2G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Iraq": {
+      "region": "Middle East",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 5.78,
+          "currency": "EUR",
+          "retail": 17.34
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 15.5,
+          "currency": "EUR",
+          "retail": 46.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 25.53,
+          "currency": "EUR",
+          "retail": 76.59
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 46.8,
+          "currency": "EUR",
+          "retail": 140.4
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 84.01,
+          "currency": "EUR",
+          "retail": 252.03
+        }
+      ],
+      "operator": {
+        "operator": "Korek Telecom",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Jordan": {
+      "region": "Middle East",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.04,
+          "currency": "EUR",
+          "retail": 6.12
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.45,
+          "currency": "EUR",
+          "retail": 16.35
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 7.93,
+          "currency": "EUR",
+          "retail": 23.79
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 13.61,
+          "currency": "EUR",
+          "retail": 40.83
+        }
+      ],
+      "operator": {
+        "operator": "Umniah Mobile Company",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Kuwait": {
+      "region": "Middle East",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.21,
+          "currency": "EUR",
+          "retail": 6.63
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.38,
+          "currency": "EUR",
+          "retail": 16.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 7.88,
+          "currency": "EUR",
+          "retail": 23.64
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 13.3,
+          "currency": "EUR",
+          "retail": 39.9
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 25.61,
+          "currency": "EUR",
+          "retail": 76.83
+        }
+      ],
+      "operator": {
+        "operator": "\"Mobile Telecommunications Company \"\"ZAIN\"\"\"",
+        "tech": "2G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "DR1"
+      }
+    },
+    "Oman": {
+      "region": "Middle East",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.84,
+          "currency": "EUR",
+          "retail": 11.52
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 10.03,
+          "currency": "EUR",
+          "retail": 30.09
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 16.42,
+          "currency": "EUR",
+          "retail": 49.26
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 29.95,
+          "currency": "EUR",
+          "retail": 89.85
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 53.63,
+          "currency": "EUR",
+          "retail": 160.89
+        }
+      ],
+      "operator": {
+        "operator": "OMAN VODAFONE",
+        "tech": "4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Qatar": {
+      "region": "Middle East",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.21,
+          "currency": "EUR",
+          "retail": 9.63
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 8.54,
+          "currency": "EUR",
+          "retail": 25.62
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 12.47,
+          "currency": "EUR",
+          "retail": 37.41
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 21.37,
+          "currency": "EUR",
+          "retail": 64.11
+        }
+      ],
+      "operator": {
+        "operator": "Ooredoo Q.P.S.C.",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Saudi Arabia": {
+      "region": "Middle East",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.67,
+          "currency": "EUR",
+          "retail": 5.01
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 4.27,
+          "currency": "EUR",
+          "retail": 12.81
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 5.92,
+          "currency": "EUR",
+          "retail": 17.76
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 10.71,
+          "currency": "EUR",
+          "retail": 32.13
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 17.24,
+          "currency": "EUR",
+          "retail": 51.72
+        }
+      ],
+      "operator": {
+        "operator": "Saudi Telecom Company",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "DR1"
+      }
+    },
+    "United Arab Emirates": {
+      "region": "Middle East",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.4,
+          "currency": "EUR",
+          "retail": 10.2
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 9.07,
+          "currency": "EUR",
+          "retail": 27.21
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 13.23,
+          "currency": "EUR",
+          "retail": 39.69
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 22.66,
+          "currency": "EUR",
+          "retail": 67.98
+        }
+      ],
+      "operator": {
+        "operator": "Emirates Integrated Telecom. Company - Du",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "DR1"
+      }
+    },
+    "Afghanistan": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 8.32,
+          "currency": "EUR",
+          "retail": 24.96
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.5,
+          "currency": "EUR",
+          "retail": 70.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 36.72,
+          "currency": "EUR",
+          "retail": 110.16
+        }
+      ],
+      "operator": {
+        "operator": "MTN Afghanistan",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Armenia": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.86,
+          "currency": "EUR",
+          "retail": 11.58
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 8.33,
+          "currency": "EUR",
+          "retail": 24.99
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 12.36,
+          "currency": "EUR",
+          "retail": 37.08
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 19.07,
+          "currency": "EUR",
+          "retail": 57.21
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 31.01,
+          "currency": "EUR",
+          "retail": 93.03
+        }
+      ],
+      "operator": {
+        "operator": "MTS Armenia CJSC",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Azerbaijan": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.79,
+          "currency": "EUR",
+          "retail": 20.37
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 18.14,
+          "currency": "EUR",
+          "retail": 54.42
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 26.45,
+          "currency": "EUR",
+          "retail": 79.35
+        }
+      ],
+      "operator": {
+        "operator": "Azercell Telekom MMC",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Bangladesh": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.94,
+          "currency": "EUR",
+          "retail": 8.82
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.49,
+          "currency": "EUR",
+          "retail": 22.47
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 12.18,
+          "currency": "EUR",
+          "retail": 36.54
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 22.13,
+          "currency": "EUR",
+          "retail": 66.39
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 39.56,
+          "currency": "EUR",
+          "retail": 118.68
+        }
+      ],
+      "operator": {
+        "operator": "Banglalink Digital Communications Ltd.",
+        "tech": "2G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Brunei": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.75,
+          "currency": "EUR",
+          "retail": 20.25
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 18.23,
+          "currency": "EUR",
+          "retail": 54.69
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 30.08,
+          "currency": "EUR",
+          "retail": 90.24
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 55.22,
+          "currency": "EUR",
+          "retail": 165.66
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 99.2,
+          "currency": "EUR",
+          "retail": 297.6
+        }
+      ],
+      "operator": {
+        "operator": "DST Communications Sdn.Bhd",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Cambodia": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 10.12,
+          "currency": "EUR",
+          "retail": 30.36
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 27.8,
+          "currency": "EUR",
+          "retail": 83.4
+        }
+      ],
+      "operator": {
+        "operator": "Smart Axiata Co.-- Ltd.",
+        "tech": "2G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "China": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 4.33,
+          "currency": "EUR",
+          "retail": 12.99
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 11.4,
+          "currency": "EUR",
+          "retail": 34.2
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 18.69,
+          "currency": "EUR",
+          "retail": 56.07
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 34.16,
+          "currency": "EUR",
+          "retail": 102.48
+        }
+      ],
+      "operator": {
+        "operator": "China Mobile Communications Corporation",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Cyprus": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.1,
+          "currency": "EUR",
+          "retail": 3.3
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.47,
+          "currency": "EUR",
+          "retail": 7.41
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.54,
+          "currency": "EUR",
+          "retail": 10.62
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 5.73,
+          "currency": "EUR",
+          "retail": 17.19
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 9.74,
+          "currency": "EUR",
+          "retail": 29.22
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 21.73,
+          "currency": "EUR",
+          "retail": 65.19
+        }
+      ],
+      "operator": {
+        "operator": "MTN Cyprus",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Georgia": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.97,
+          "currency": "EUR",
+          "retail": 8.91
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.57,
+          "currency": "EUR",
+          "retail": 22.71
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 12.3,
+          "currency": "EUR",
+          "retail": 36.9
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 22.37,
+          "currency": "EUR",
+          "retail": 67.11
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 39.96,
+          "currency": "EUR",
+          "retail": 119.88
+        }
+      ],
+      "operator": {
+        "operator": "Veon Georgia LLC",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Hong Kong": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.72,
+          "currency": "EUR",
+          "retail": 5.16
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 4.28,
+          "currency": "EUR",
+          "retail": 12.84
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 6.39,
+          "currency": "EUR",
+          "retail": 19.17
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 11.41,
+          "currency": "EUR",
+          "retail": 34.23
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 20.2,
+          "currency": "EUR",
+          "retail": 60.6
+        }
+      ],
+      "operator": {
+        "operator": "China Mobile Hong Kong Company Ltd.",
+        "tech": "2G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "India": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.39,
+          "currency": "EUR",
+          "retail": 7.17
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.92,
+          "currency": "EUR",
+          "retail": 17.76
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.58,
+          "currency": "EUR",
+          "retail": 28.74
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 14.49,
+          "currency": "EUR",
+          "retail": 43.47
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 26.31,
+          "currency": "EUR",
+          "retail": 78.93
+        }
+      ],
+      "operator": {
+        "operator": "Reliance Jio Infocomm Limited",
+        "tech": "4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Indonesia": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.72,
+          "currency": "EUR",
+          "retail": 5.16
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 4.0,
+          "currency": "EUR",
+          "retail": 12.0
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 6.39,
+          "currency": "EUR",
+          "retail": 19.17
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 11.41,
+          "currency": "EUR",
+          "retail": 34.23
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 20.2,
+          "currency": "EUR",
+          "retail": 60.6
+        }
+      ],
+      "operator": {
+        "operator": "PT INDOSAT Tbk",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Japan": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.74,
+          "currency": "EUR",
+          "retail": 5.22
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 3.76,
+          "currency": "EUR",
+          "retail": 11.28
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 5.56,
+          "currency": "EUR",
+          "retail": 16.68
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 8.59,
+          "currency": "EUR",
+          "retail": 25.77
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 13.95,
+          "currency": "EUR",
+          "retail": 41.85
+        }
+      ],
+      "operator": {
+        "operator": "NTT DOCOMO",
+        "tech": "3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Kazakhstan": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.82,
+          "currency": "EUR",
+          "retail": 5.46
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 4.46,
+          "currency": "EUR",
+          "retail": 13.38
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 6.58,
+          "currency": "EUR",
+          "retail": 19.74
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 9.98,
+          "currency": "EUR",
+          "retail": 29.94
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 16.23,
+          "currency": "EUR",
+          "retail": 48.69
+        }
+      ],
+      "operator": {
+        "operator": "KAR-TEL LLP",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Kyrgyzstan": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.82,
+          "currency": "EUR",
+          "retail": 5.46
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 4.46,
+          "currency": "EUR",
+          "retail": 13.38
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 6.58,
+          "currency": "EUR",
+          "retail": 19.74
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 9.98,
+          "currency": "EUR",
+          "retail": 29.94
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 16.23,
+          "currency": "EUR",
+          "retail": 48.69
+        }
+      ],
+      "operator": {
+        "operator": "Sky Mobile LLC",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Laos": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 12.55,
+          "currency": "EUR",
+          "retail": 37.65
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 34.64,
+          "currency": "EUR",
+          "retail": 103.92
+        }
+      ],
+      "operator": {
+        "operator": "Star Telecom",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Macao": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.21,
+          "currency": "EUR",
+          "retail": 9.63
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 8.54,
+          "currency": "EUR",
+          "retail": 25.62
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 12.47,
+          "currency": "EUR",
+          "retail": 37.41
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 21.37,
+          "currency": "EUR",
+          "retail": 64.11
+        }
+      ],
+      "operator": {
+        "operator": "Hutchison",
+        "tech": "3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Malaysia": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.21,
+          "currency": "EUR",
+          "retail": 6.63
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.38,
+          "currency": "EUR",
+          "retail": 16.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 8.5,
+          "currency": "EUR",
+          "retail": 25.5
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 14.59,
+          "currency": "EUR",
+          "retail": 43.77
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 25.3,
+          "currency": "EUR",
+          "retail": 75.9
+        }
+      ],
+      "operator": {
+        "operator": "Maxis Mobile Services Sdn Bhd",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Mongolia": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 12.55,
+          "currency": "EUR",
+          "retail": 37.65
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 34.64,
+          "currency": "EUR",
+          "retail": 103.92
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 57.43,
+          "currency": "EUR",
+          "retail": 172.29
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 105.76,
+          "currency": "EUR",
+          "retail": 317.28
+        }
+      ],
+      "operator": {
+        "operator": "Mongolia Mobicom",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Nepal": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.53,
+          "currency": "EUR",
+          "retail": 10.59
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 10.0,
+          "currency": "EUR",
+          "retail": 30.0
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 15.7,
+          "currency": "EUR",
+          "retail": 47.1
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 28.81,
+          "currency": "EUR",
+          "retail": 86.43
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 53.79,
+          "currency": "EUR",
+          "retail": 161.37
+        }
+      ],
+      "operator": {
+        "operator": "Nepal Doorsanchar Company Ltd.",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Pakistan": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 0.83,
+          "currency": "EUR",
+          "retail": 2.49
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.35,
+          "currency": "EUR",
+          "retail": 7.05
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.72,
+          "currency": "EUR",
+          "retail": 11.16
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 6.96,
+          "currency": "EUR",
+          "retail": 20.88
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 13.07,
+          "currency": "EUR",
+          "retail": 39.21
+        }
+      ],
+      "operator": {
+        "operator": "Pakistan Mobile Communications Limited (PMCL)",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Philippines": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.84,
+          "currency": "EUR",
+          "retail": 11.52
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 10.03,
+          "currency": "EUR",
+          "retail": 30.09
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 16.42,
+          "currency": "EUR",
+          "retail": 49.26
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 29.95,
+          "currency": "EUR",
+          "retail": 89.85
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 53.63,
+          "currency": "EUR",
+          "retail": 160.89
+        }
+      ],
+      "operator": {
+        "operator": "Globe Telecom-- Inc.",
+        "tech": "2G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Singapore": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.72,
+          "currency": "EUR",
+          "retail": 5.16
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 4.0,
+          "currency": "EUR",
+          "retail": 12.0
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 6.39,
+          "currency": "EUR",
+          "retail": 19.17
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 11.41,
+          "currency": "EUR",
+          "retail": 34.23
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 20.2,
+          "currency": "EUR",
+          "retail": 60.6
+        }
+      ],
+      "operator": {
+        "operator": "Singtel Mobile Singapore Pte Ltd",
+        "tech": "3G|4G5G|LTE-M|",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "South Korea": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.46,
+          "currency": "EUR",
+          "retail": 4.38
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 4.15,
+          "currency": "EUR",
+          "retail": 12.45
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 6.42,
+          "currency": "EUR",
+          "retail": 19.26
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 11.83,
+          "currency": "EUR",
+          "retail": 35.49
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 22.16,
+          "currency": "EUR",
+          "retail": 66.48
+        }
+      ],
+      "operator": {
+        "operator": "SK Telecom",
+        "tech": "3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Sri Lanka": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.91,
+          "currency": "EUR",
+          "retail": 5.73
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 4.56,
+          "currency": "EUR",
+          "retail": 13.68
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 7.3,
+          "currency": "EUR",
+          "retail": 21.9
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 13.1,
+          "currency": "EUR",
+          "retail": 39.3
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 23.25,
+          "currency": "EUR",
+          "retail": 69.75
+        }
+      ],
+      "operator": {
+        "operator": "Hutchison Telecommunications Lanka (PVT) LTD.",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Taiwan": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.08,
+          "currency": "EUR",
+          "retail": 6.24
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.9,
+          "currency": "EUR",
+          "retail": 17.7
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.18,
+          "currency": "EUR",
+          "retail": 27.54
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 17.01,
+          "currency": "EUR",
+          "retail": 51.03
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 31.7,
+          "currency": "EUR",
+          "retail": 95.1
+        }
+      ],
+      "operator": {
+        "operator": "Taiwan Mobile",
+        "tech": "3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Thailand": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.67,
+          "currency": "EUR",
+          "retail": 5.01
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 4.0,
+          "currency": "EUR",
+          "retail": 12.0
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 6.16,
+          "currency": "EUR",
+          "retail": 18.48
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 10.67,
+          "currency": "EUR",
+          "retail": 32.01
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 18.61,
+          "currency": "EUR",
+          "retail": 55.83
+        }
+      ],
+      "operator": {
+        "operator": "Advanced Wireless Network Company Limited",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Uzbekistan": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.39,
+          "currency": "EUR",
+          "retail": 7.17
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.92,
+          "currency": "EUR",
+          "retail": 17.76
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.58,
+          "currency": "EUR",
+          "retail": 28.74
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 14.49,
+          "currency": "EUR",
+          "retail": 43.47
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 26.31,
+          "currency": "EUR",
+          "retail": 78.93
+        }
+      ],
+      "operator": {
+        "operator": "Unitel LLC",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR2"
+      }
+    },
+    "Viet Nam": {
+      "region": "Asia",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.41,
+          "currency": "EUR",
+          "retail": 4.23
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 4.0,
+          "currency": "EUR",
+          "retail": 12.0
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 6.22,
+          "currency": "EUR",
+          "retail": 18.66
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 11.6,
+          "currency": "EUR",
+          "retail": 34.8
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 21.51,
+          "currency": "EUR",
+          "retail": 64.53
+        }
+      ],
+      "operator": {
+        "operator": "Mobifone Corporation",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Algeria": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 5.78,
+          "currency": "EUR",
+          "retail": 17.34
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 15.5,
+          "currency": "EUR",
+          "retail": 46.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 25.53,
+          "currency": "EUR",
+          "retail": 76.59
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 46.8,
+          "currency": "EUR",
+          "retail": 140.4
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 84.01,
+          "currency": "EUR",
+          "retail": 252.03
+        }
+      ],
+      "operator": {
+        "operator": "Orascom Telecom Algerie SPA",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Angola": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 9.36,
+          "currency": "EUR",
+          "retail": 28.08
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 26.5,
+          "currency": "EUR",
+          "retail": 79.5
+        }
+      ],
+      "operator": {
+        "operator": "Africell Angola",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Benin": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 15.83,
+          "currency": "EUR",
+          "retail": 47.49
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 43.94,
+          "currency": "EUR",
+          "retail": 131.82
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 72.92,
+          "currency": "EUR",
+          "retail": 218.76
+        }
+      ],
+      "operator": {
+        "operator": "MTN Benin",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Botswana": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.75,
+          "currency": "EUR",
+          "retail": 20.25
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 18.23,
+          "currency": "EUR",
+          "retail": 54.69
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 30.08,
+          "currency": "EUR",
+          "retail": 90.24
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 55.22,
+          "currency": "EUR",
+          "retail": 165.66
+        }
+      ],
+      "operator": {
+        "operator": "Orange Botswana (pty)Ltd",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Burkina Faso": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 11.67,
+          "currency": "EUR",
+          "retail": 35.01
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 32.18,
+          "currency": "EUR",
+          "retail": 96.54
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 53.33,
+          "currency": "EUR",
+          "retail": 159.99
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 98.18,
+          "currency": "EUR",
+          "retail": 294.54
+        }
+      ],
+      "operator": {
+        "operator": "Orange Burkina Faso S.A.",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Cameroon": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.75,
+          "currency": "EUR",
+          "retail": 20.25
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 18.23,
+          "currency": "EUR",
+          "retail": 54.69
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 30.08,
+          "currency": "EUR",
+          "retail": 90.24
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 55.22,
+          "currency": "EUR",
+          "retail": 165.66
+        }
+      ],
+      "operator": {
+        "operator": "MTN Cameroon",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Cape Verde": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 11.22,
+          "currency": "EUR",
+          "retail": 33.66
+        }
+      ],
+      "operator": {
+        "operator": "CV MOVEL",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Central African Republic": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 8.68,
+          "currency": "EUR",
+          "retail": 26.04
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.71,
+          "currency": "EUR",
+          "retail": 71.13
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 39.2,
+          "currency": "EUR",
+          "retail": 117.6
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 72.06,
+          "currency": "EUR",
+          "retail": 216.18
+        }
+      ],
+      "operator": {
+        "operator": "Orange Centrafrique",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Chad": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 8.82,
+          "currency": "EUR",
+          "retail": 26.46
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.71,
+          "currency": "EUR",
+          "retail": 71.13
+        }
+      ],
+      "operator": {
+        "operator": "Millicom Chad",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR2"
+      }
+    },
+    "Congo": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 8.32,
+          "currency": "EUR",
+          "retail": 24.96
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.5,
+          "currency": "EUR",
+          "retail": 70.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 36.72,
+          "currency": "EUR",
+          "retail": 110.16
+        }
+      ],
+      "operator": {
+        "operator": "MTN Congo Brazzaville",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Democratic Republic Of The Congo": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.5,
+          "currency": "EUR",
+          "retail": 7.5
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.1,
+          "currency": "EUR",
+          "retail": 21.3
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 11.12,
+          "currency": "EUR",
+          "retail": 33.36
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 20.33,
+          "currency": "EUR",
+          "retail": 60.99
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 38.01,
+          "currency": "EUR",
+          "retail": 114.03
+        }
+      ],
+      "operator": {
+        "operator": "Vodacom Congo DRC",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Egypt": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.53,
+          "currency": "EUR",
+          "retail": 7.59
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 6.41,
+          "currency": "EUR",
+          "retail": 19.23
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.35,
+          "currency": "EUR",
+          "retail": 28.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 16.03,
+          "currency": "EUR",
+          "retail": 48.09
+        }
+      ],
+      "operator": {
+        "operator": "Orange Egypt for Telecommunications",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Eswatini": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 8.32,
+          "currency": "EUR",
+          "retail": 24.96
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.5,
+          "currency": "EUR",
+          "retail": 70.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 36.72,
+          "currency": "EUR",
+          "retail": 110.16
+        }
+      ],
+      "operator": {
+        "operator": "MTN Swaziland",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Ethiopia": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 9.07,
+          "currency": "EUR",
+          "retail": 27.21
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.19,
+          "currency": "EUR",
+          "retail": 69.57
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 35.91,
+          "currency": "EUR",
+          "retail": 107.73
+        }
+      ],
+      "operator": {
+        "operator": "Ethio Telecom",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "DR1"
+      }
+    },
+    "Gabon": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 9.62,
+          "currency": "EUR",
+          "retail": 28.86
+        }
+      ],
+      "operator": {
+        "operator": "Libertis sa",
+        "tech": "2G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR2"
+      }
+    },
+    "Gambia": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 9.57,
+          "currency": "EUR",
+          "retail": 28.71
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 27.27,
+          "currency": "EUR",
+          "retail": 81.81
+        }
+      ],
+      "operator": {
+        "operator": "AFRICELL",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Ghana": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 4.56,
+          "currency": "EUR",
+          "retail": 13.68
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 10.69,
+          "currency": "EUR",
+          "retail": 32.07
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 16.2,
+          "currency": "EUR",
+          "retail": 48.6
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 25.38,
+          "currency": "EUR",
+          "retail": 76.14
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 41.7,
+          "currency": "EUR",
+          "retail": 125.1
+        }
+      ],
+      "operator": {
+        "operator": "Ghana Telecommunications Company Limited",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Guinea": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 10.22,
+          "currency": "EUR",
+          "retail": 30.66
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 28.07,
+          "currency": "EUR",
+          "retail": 84.21
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 46.48,
+          "currency": "EUR",
+          "retail": 139.44
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 85.55,
+          "currency": "EUR",
+          "retail": 256.65
+        }
+      ],
+      "operator": {
+        "operator": "Orange Guinea SA",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Guinea-Bissau": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 5.78,
+          "currency": "EUR",
+          "retail": 17.34
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 15.5,
+          "currency": "EUR",
+          "retail": 46.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 25.53,
+          "currency": "EUR",
+          "retail": 76.59
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 46.8,
+          "currency": "EUR",
+          "retail": 140.4
+        }
+      ],
+      "operator": {
+        "operator": "Orange Bissau",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Ivory Coast": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 8.68,
+          "currency": "EUR",
+          "retail": 26.04
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.71,
+          "currency": "EUR",
+          "retail": 71.13
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 39.2,
+          "currency": "EUR",
+          "retail": 117.6
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 72.06,
+          "currency": "EUR",
+          "retail": 216.18
+        }
+      ],
+      "operator": {
+        "operator": "Orange Ivory Coast",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Lesotho": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.21,
+          "currency": "EUR",
+          "retail": 6.63
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.38,
+          "currency": "EUR",
+          "retail": 16.14
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 8.67,
+          "currency": "EUR",
+          "retail": 26.01
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 15.62,
+          "currency": "EUR",
+          "retail": 46.86
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 27.8,
+          "currency": "EUR",
+          "retail": 83.4
+        }
+      ],
+      "operator": {
+        "operator": "VODACOM",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Liberia": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 8.68,
+          "currency": "EUR",
+          "retail": 26.04
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.71,
+          "currency": "EUR",
+          "retail": 71.13
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 39.2,
+          "currency": "EUR",
+          "retail": 117.6
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 72.06,
+          "currency": "EUR",
+          "retail": 216.18
+        }
+      ],
+      "operator": {
+        "operator": "Orange Liberia",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Madagascar": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 5.78,
+          "currency": "EUR",
+          "retail": 17.34
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 15.5,
+          "currency": "EUR",
+          "retail": 46.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 25.53,
+          "currency": "EUR",
+          "retail": 76.59
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 46.8,
+          "currency": "EUR",
+          "retail": 140.4
+        }
+      ],
+      "operator": {
+        "operator": "Orange Madagascar",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Mali": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 5.78,
+          "currency": "EUR",
+          "retail": 17.34
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 15.5,
+          "currency": "EUR",
+          "retail": 46.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 25.53,
+          "currency": "EUR",
+          "retail": 76.59
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 46.8,
+          "currency": "EUR",
+          "retail": 140.4
+        }
+      ],
+      "operator": {
+        "operator": "ORANGE MALI SA",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Mauritania": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 11.09,
+          "currency": "EUR",
+          "retail": 33.27
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 30.54,
+          "currency": "EUR",
+          "retail": 91.62
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 50.59,
+          "currency": "EUR",
+          "retail": 151.77
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 93.12,
+          "currency": "EUR",
+          "retail": 279.36
+        }
+      ],
+      "operator": {
+        "operator": "Mauritel",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Mauritius": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.17,
+          "currency": "EUR",
+          "retail": 9.51
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.65,
+          "currency": "EUR",
+          "retail": 22.95
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 11.68,
+          "currency": "EUR",
+          "retail": 35.04
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 18.4,
+          "currency": "EUR",
+          "retail": 55.2
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 30.34,
+          "currency": "EUR",
+          "retail": 91.02
+        }
+      ],
+      "operator": {
+        "operator": "Emtel Ltd.",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR2"
+      }
+    },
+    "Morocco": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.56,
+          "currency": "EUR",
+          "retail": 4.68
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 3.1,
+          "currency": "EUR",
+          "retail": 9.3
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 4.48,
+          "currency": "EUR",
+          "retail": 13.44
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 6.79,
+          "currency": "EUR",
+          "retail": 20.37
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 10.92,
+          "currency": "EUR",
+          "retail": 32.76
+        }
+      ],
+      "operator": {
+        "operator": "ITISSALAT AL MAGHRIB S.A.",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Mozambique": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.17,
+          "currency": "EUR",
+          "retail": 9.51
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.65,
+          "currency": "EUR",
+          "retail": 22.95
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 11.68,
+          "currency": "EUR",
+          "retail": 35.04
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 18.4,
+          "currency": "EUR",
+          "retail": 55.2
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 30.34,
+          "currency": "EUR",
+          "retail": 91.02
+        }
+      ],
+      "operator": {
+        "operator": "Vodacom Mozambique (VM-- SA)",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Niger": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 8.68,
+          "currency": "EUR",
+          "retail": 26.04
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.71,
+          "currency": "EUR",
+          "retail": 71.13
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 39.2,
+          "currency": "EUR",
+          "retail": 117.6
+        }
+      ],
+      "operator": {
+        "operator": "ATLANTIQUE TELECOM NIGER SA",
+        "tech": "2G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR2"
+      }
+    },
+    "Nigeria": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.8,
+          "currency": "EUR",
+          "retail": 8.4
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.07,
+          "currency": "EUR",
+          "retail": 21.21
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 11.48,
+          "currency": "EUR",
+          "retail": 34.44
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 20.84,
+          "currency": "EUR",
+          "retail": 62.52
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 37.22,
+          "currency": "EUR",
+          "retail": 111.66
+        }
+      ],
+      "operator": {
+        "operator": "Globacom",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Reunion": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.52,
+          "currency": "EUR",
+          "retail": 4.56
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 3.47,
+          "currency": "EUR",
+          "retail": 10.41
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 5.47,
+          "currency": "EUR",
+          "retail": 16.41
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 9.73,
+          "currency": "EUR",
+          "retail": 29.19
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 17.16,
+          "currency": "EUR",
+          "retail": 51.48
+        }
+      ],
+      "operator": {
+        "operator": "Orange Reunion",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Rwanda": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 8.68,
+          "currency": "EUR",
+          "retail": 26.04
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.71,
+          "currency": "EUR",
+          "retail": 71.13
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 39.2,
+          "currency": "EUR",
+          "retail": 117.6
+        }
+      ],
+      "operator": {
+        "operator": "MTN Rwandacell Ltd.",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Senegal": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.75,
+          "currency": "EUR",
+          "retail": 20.25
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 18.23,
+          "currency": "EUR",
+          "retail": 54.69
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 30.08,
+          "currency": "EUR",
+          "retail": 90.24
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 55.22,
+          "currency": "EUR",
+          "retail": 165.66
+        }
+      ],
+      "operator": {
+        "operator": "Orange Sonatel SA",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Sierra Leone": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.24,
+          "currency": "EUR",
+          "retail": 18.72
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 17.78,
+          "currency": "EUR",
+          "retail": 53.34
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 27.54,
+          "currency": "EUR",
+          "retail": 82.62
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 50.82,
+          "currency": "EUR",
+          "retail": 152.46
+        }
+      ],
+      "operator": {
+        "operator": "Airtel (SL) Ltd",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "South Africa": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.81,
+          "currency": "EUR",
+          "retail": 8.43
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 6.45,
+          "currency": "EUR",
+          "retail": 19.35
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.74,
+          "currency": "EUR",
+          "retail": 29.22
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 15.19,
+          "currency": "EUR",
+          "retail": 45.57
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 24.9,
+          "currency": "EUR",
+          "retail": 74.7
+        }
+      ],
+      "operator": {
+        "operator": "Vodacom(Pty)Ltd.",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "South Sudan": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 8.32,
+          "currency": "EUR",
+          "retail": 24.96
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.5,
+          "currency": "EUR",
+          "retail": 70.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 36.72,
+          "currency": "EUR",
+          "retail": 110.16
+        }
+      ],
+      "operator": {
+        "operator": "MTN South Sudan",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Sudan": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.75,
+          "currency": "EUR",
+          "retail": 20.25
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 18.23,
+          "currency": "EUR",
+          "retail": 54.69
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 30.08,
+          "currency": "EUR",
+          "retail": 90.24
+        }
+      ],
+      "operator": {
+        "operator": "MTN Sudan",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Tanzania": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.5,
+          "currency": "EUR",
+          "retail": 7.5
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.1,
+          "currency": "EUR",
+          "retail": 21.3
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 11.12,
+          "currency": "EUR",
+          "retail": 33.36
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 20.33,
+          "currency": "EUR",
+          "retail": 60.99
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 38.01,
+          "currency": "EUR",
+          "retail": 114.03
+        }
+      ],
+      "operator": {
+        "operator": "Vodacom Tanzania PLC",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Tunisia": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.38,
+          "currency": "EUR",
+          "retail": 4.14
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 3.12,
+          "currency": "EUR",
+          "retail": 9.36
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 5.47,
+          "currency": "EUR",
+          "retail": 16.41
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 9.73,
+          "currency": "EUR",
+          "retail": 29.19
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 17.16,
+          "currency": "EUR",
+          "retail": 51.48
+        }
+      ],
+      "operator": {
+        "operator": "Orange Tunisia",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Uganda": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.4,
+          "currency": "EUR",
+          "retail": 19.2
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 17.1,
+          "currency": "EUR",
+          "retail": 51.3
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 24.93,
+          "currency": "EUR",
+          "retail": 74.79
+        }
+      ],
+      "operator": {
+        "operator": "MTN Uganda",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Zambia": {
+      "region": "Africa",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.4,
+          "currency": "EUR",
+          "retail": 19.2
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 17.1,
+          "currency": "EUR",
+          "retail": 51.3
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 25.53,
+          "currency": "EUR",
+          "retail": 76.59
+        }
+      ],
+      "operator": {
+        "operator": "MTN Zambia Ltd.",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Bahamas": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.12,
+          "currency": "EUR",
+          "retail": 18.36
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 16.33,
+          "currency": "EUR",
+          "retail": 48.99
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 23.8,
+          "currency": "EUR",
+          "retail": 71.4
+        }
+      ],
+      "operator": {
+        "operator": "BE ALIV Ltd.",
+        "tech": "3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "British Virgin Islands": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 7.94,
+          "currency": "EUR",
+          "retail": 23.82
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 22.5,
+          "currency": "EUR",
+          "retail": 67.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 35.12,
+          "currency": "EUR",
+          "retail": 105.36
+        }
+      ],
+      "operator": {
+        "operator": "DIGICEL BRITISH VIRGIN ISLANDS",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Canada": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.4,
+          "currency": "EUR",
+          "retail": 7.2
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 6.41,
+          "currency": "EUR",
+          "retail": 19.23
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.35,
+          "currency": "EUR",
+          "retail": 28.05
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 16.03,
+          "currency": "EUR",
+          "retail": 48.09
+        }
+      ],
+      "operator": {
+        "operator": "Telus Communication Inc.",
+        "tech": "3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR2"
+      }
+    },
+    "Costa Rica": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.11,
+          "currency": "EUR",
+          "retail": 6.33
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.63,
+          "currency": "EUR",
+          "retail": 16.89
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 8.21,
+          "currency": "EUR",
+          "retail": 24.63
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 14.07,
+          "currency": "EUR",
+          "retail": 42.21
+        }
+      ],
+      "operator": {
+        "operator": "TELEFONICA COSTA RICA",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Dominican Republic": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 9.37,
+          "currency": "EUR",
+          "retail": 28.11
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 25.65,
+          "currency": "EUR",
+          "retail": 76.95
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 42.44,
+          "currency": "EUR",
+          "retail": 127.32
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 78.05,
+          "currency": "EUR",
+          "retail": 234.15
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 140.37,
+          "currency": "EUR",
+          "retail": 421.11
+        }
+      ],
+      "operator": {
+        "operator": "ALTICE Dominicana sa",
+        "tech": "2G|3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR2"
+      }
+    },
+    "El Salvador": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.21,
+          "currency": "EUR",
+          "retail": 6.63
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 6.89,
+          "currency": "EUR",
+          "retail": 20.67
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.61,
+          "currency": "EUR",
+          "retail": 28.83
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 15.52,
+          "currency": "EUR",
+          "retail": 46.56
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 31.52,
+          "currency": "EUR",
+          "retail": 94.56
+        }
+      ],
+      "operator": {
+        "operator": "El Salvador Telefonica",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Greenland": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 11.22,
+          "currency": "EUR",
+          "retail": 33.66
+        }
+      ],
+      "operator": {
+        "operator": "Tele Greenland A/S",
+        "tech": "2G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Guatemala": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.26,
+          "currency": "EUR",
+          "retail": 9.78
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 6.89,
+          "currency": "EUR",
+          "retail": 20.67
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 10.88,
+          "currency": "EUR",
+          "retail": 32.64
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 16.96,
+          "currency": "EUR",
+          "retail": 50.88
+        }
+      ],
+      "operator": {
+        "operator": "Guatemala Telefonica Moviles",
+        "tech": "2G|3G",
+        "lte": false,
+        "five_g": false,
+        "zone": "IR2"
+      }
+    },
+    "Honduras": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 4.82,
+          "currency": "EUR",
+          "retail": 14.46
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 12.83,
+          "currency": "EUR",
+          "retail": 38.49
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 18.71,
+          "currency": "EUR",
+          "retail": 56.13
+        }
+      ],
+      "operator": {
+        "operator": "CELTEL",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Jamaica": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.12,
+          "currency": "EUR",
+          "retail": 18.36
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 16.33,
+          "currency": "EUR",
+          "retail": 48.99
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 23.8,
+          "currency": "EUR",
+          "retail": 71.4
+        }
+      ],
+      "operator": {
+        "operator": "Digicel (Jamaica) Limited",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Mexico": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.24,
+          "currency": "EUR",
+          "retail": 6.72
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.98,
+          "currency": "EUR",
+          "retail": 17.94
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 8.73,
+          "currency": "EUR",
+          "retail": 26.19
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 14.96,
+          "currency": "EUR",
+          "retail": 44.88
+        }
+      ],
+      "operator": {
+        "operator": "Movistar Mexico",
+        "tech": "2G|3G|4G|LTE-M|NB-IOT",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Netherlands Antilles": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.12,
+          "currency": "EUR",
+          "retail": 18.36
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 16.33,
+          "currency": "EUR",
+          "retail": 48.99
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 23.8,
+          "currency": "EUR",
+          "retail": 71.4
+        }
+      ],
+      "operator": {
+        "operator": "Telcell N.V. ANTTC",
+        "tech": "4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Nicaragua": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.26,
+          "currency": "EUR",
+          "retail": 9.78
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 6.89,
+          "currency": "EUR",
+          "retail": 20.67
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 10.88,
+          "currency": "EUR",
+          "retail": 32.64
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 16.96,
+          "currency": "EUR",
+          "retail": 50.88
+        }
+      ],
+      "operator": {
+        "operator": "Telefonica Moviles-- Movistar",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR2"
+      }
+    },
+    "Panama": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.4,
+          "currency": "EUR",
+          "retail": 19.2
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 17.1,
+          "currency": "EUR",
+          "retail": 51.3
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 24.93,
+          "currency": "EUR",
+          "retail": 74.79
+        }
+      ],
+      "operator": {
+        "operator": "Telefonica Moviles-- Movistar",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Trinidad And Tobago": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.12,
+          "currency": "EUR",
+          "retail": 18.36
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 16.33,
+          "currency": "EUR",
+          "retail": 48.99
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 23.8,
+          "currency": "EUR",
+          "retail": 71.4
+        }
+      ],
+      "operator": {
+        "operator": "Digicel Trinidad & Tobago",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "United States": {
+      "region": "North America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.25,
+          "currency": "EUR",
+          "retail": 3.75
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 3.55,
+          "currency": "EUR",
+          "retail": 10.65
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 5.51,
+          "currency": "EUR",
+          "retail": 16.53
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 10.17,
+          "currency": "EUR",
+          "retail": 30.51
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 19.08,
+          "currency": "EUR",
+          "retail": 57.24
+        }
+      ],
+      "operator": {
+        "operator": "AT&T Mobility",
+        "tech": "4G|5G|NB-IOT|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Argentina": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.8,
+          "currency": "EUR",
+          "retail": 8.4
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 6.8,
+          "currency": "EUR",
+          "retail": 20.4
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 10.08,
+          "currency": "EUR",
+          "retail": 30.24
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 15.54,
+          "currency": "EUR",
+          "retail": 46.62
+        }
+      ],
+      "operator": {
+        "operator": "Movistar",
+        "tech": "2G|3G|4G|LTE-M",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Bolivia": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 4.82,
+          "currency": "EUR",
+          "retail": 14.46
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 12.83,
+          "currency": "EUR",
+          "retail": 38.49
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 18.71,
+          "currency": "EUR",
+          "retail": 56.13
+        }
+      ],
+      "operator": {
+        "operator": "Telefonica de Bolivia S.A.",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Brazil": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.8,
+          "currency": "EUR",
+          "retail": 8.4
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.07,
+          "currency": "EUR",
+          "retail": 21.21
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 11.48,
+          "currency": "EUR",
+          "retail": 34.44
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 20.84,
+          "currency": "EUR",
+          "retail": 62.52
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 37.22,
+          "currency": "EUR",
+          "retail": 111.66
+        }
+      ],
+      "operator": {
+        "operator": "Vivo",
+        "tech": "2G|3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Chile": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.64,
+          "currency": "EUR",
+          "retail": 7.92
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 6.28,
+          "currency": "EUR",
+          "retail": 18.84
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.95,
+          "currency": "EUR",
+          "retail": 29.85
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 17.38,
+          "currency": "EUR",
+          "retail": 52.14
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 30.42,
+          "currency": "EUR",
+          "retail": 91.26
+        }
+      ],
+      "operator": {
+        "operator": "Telefonica Movil",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Colombia": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.24,
+          "currency": "EUR",
+          "retail": 6.72
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.98,
+          "currency": "EUR",
+          "retail": 17.94
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.61,
+          "currency": "EUR",
+          "retail": 28.83
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 15.52,
+          "currency": "EUR",
+          "retail": 46.56
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 31.52,
+          "currency": "EUR",
+          "retail": 94.56
+        }
+      ],
+      "operator": {
+        "operator": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+        "tech": "2G|3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Ecuador": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.8,
+          "currency": "EUR",
+          "retail": 8.4
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.07,
+          "currency": "EUR",
+          "retail": 21.21
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 11.48,
+          "currency": "EUR",
+          "retail": 34.44
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 20.84,
+          "currency": "EUR",
+          "retail": 62.52
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 37.22,
+          "currency": "EUR",
+          "retail": 111.66
+        }
+      ],
+      "operator": {
+        "operator": "OTECEL S.A",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "French Guiana": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 0.83,
+          "currency": "EUR",
+          "retail": 2.49
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.35,
+          "currency": "EUR",
+          "retail": 7.05
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.72,
+          "currency": "EUR",
+          "retail": 11.16
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 6.92,
+          "currency": "EUR",
+          "retail": 20.76
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 12.92,
+          "currency": "EUR",
+          "retail": 38.76
+        }
+      ],
+      "operator": {
+        "operator": "Outremer Telecom",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Guyana": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.12,
+          "currency": "EUR",
+          "retail": 18.36
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 16.33,
+          "currency": "EUR",
+          "retail": 48.99
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 23.8,
+          "currency": "EUR",
+          "retail": 71.4
+        }
+      ],
+      "operator": {
+        "operator": "Digicel Guyana",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Paraguay": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 3.26,
+          "currency": "EUR",
+          "retail": 9.78
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 6.89,
+          "currency": "EUR",
+          "retail": 20.67
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 10.88,
+          "currency": "EUR",
+          "retail": 32.64
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 16.96,
+          "currency": "EUR",
+          "retail": 50.88
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 31.52,
+          "currency": "EUR",
+          "retail": 94.56
+        }
+      ],
+      "operator": {
+        "operator": "Telecel S.A.",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR2"
+      }
+    },
+    "Peru": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.56,
+          "currency": "EUR",
+          "retail": 7.68
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.98,
+          "currency": "EUR",
+          "retail": 17.94
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 8.73,
+          "currency": "EUR",
+          "retail": 26.19
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 14.96,
+          "currency": "EUR",
+          "retail": 44.88
+        }
+      ],
+      "operator": {
+        "operator": "Telefonica del Peru S.A",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "Suriname": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 6.12,
+          "currency": "EUR",
+          "retail": 18.36
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 16.33,
+          "currency": "EUR",
+          "retail": 48.99
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 23.8,
+          "currency": "EUR",
+          "retail": 71.4
+        }
+      ],
+      "operator": {
+        "operator": "Digicel",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "DR1"
+      }
+    },
+    "Uruguay": {
+      "region": "South America",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.8,
+          "currency": "EUR",
+          "retail": 8.4
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.07,
+          "currency": "EUR",
+          "retail": 21.21
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 11.48,
+          "currency": "EUR",
+          "retail": 34.44
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 20.84,
+          "currency": "EUR",
+          "retail": 62.52
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 37.22,
+          "currency": "EUR",
+          "retail": 111.66
+        }
+      ],
+      "operator": {
+        "operator": "Telefonica Moviles Del Uruguay S.A.",
+        "tech": "2G|3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Australia": {
+      "region": "Oceania",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.39,
+          "currency": "EUR",
+          "retail": 4.17
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.67,
+          "currency": "EUR",
+          "retail": 8.01
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.82,
+          "currency": "EUR",
+          "retail": 11.46
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 6.41,
+          "currency": "EUR",
+          "retail": 19.23
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 10.15,
+          "currency": "EUR",
+          "retail": 30.45
+        }
+      ],
+      "operator": {
+        "operator": "Optus Mobile Pty Ltd",
+        "tech": "3G|4G|5G",
+        "lte": true,
+        "five_g": true,
+        "zone": "IR1"
+      }
+    },
+    "Fiji": {
+      "region": "Oceania",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 13.02,
+          "currency": "EUR",
+          "retail": 39.06
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 36.01,
+          "currency": "EUR",
+          "retail": 108.03
+        }
+      ],
+      "operator": {
+        "operator": "Vodafone Fiji Limited",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "French Polynesia": {
+      "region": "Oceania",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 14.56,
+          "currency": "EUR",
+          "retail": 43.68
+        }
+      ],
+      "operator": {
+        "operator": "Vini S.A.S.",
+        "tech": "2G|3G|4G",
+        "lte": true,
+        "five_g": false,
+        "zone": "IR1"
+      }
+    },
+    "New Zealand": {
+      "region": "Oceania",
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.27,
+          "currency": "EUR",
+          "retail": 3.81
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 3.03,
+          "currency": "EUR",
+          "retail": 9.09
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 4.61,
+          "currency": "EUR",
+          "retail": 13.83
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 7.25,
+          "currency": "EUR",
+          "retail": 21.75
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 11.94,
+          "currency": "EUR",
+          "retail": 35.82
+        }
+      ],
+      "operator": {
+        "operator": "Spark New Zealand Trading Limited",
+        "tech": "2G|3G|4G|5G|LTE-M",
+        "lte": true,
+        "five_g": true,
+        "zone": "DR1"
+      }
+    }
+  },
+  "regions": {
+    "Europe": {
+      "countries": [
+        "Albania",
+        "Austria",
+        "Belgium",
+        "Bosnia & Herzegovina",
+        "Bulgaria",
+        "Croatia",
+        "Czech Republic",
+        "Cyprus",
+        "Denmark",
+        "Estonia",
+        "Faroe Islands",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Iceland",
+        "Isle of Man",
+        "Israel",
+        "Italy",
+        "Latvia",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Moldova",
+        "Montenegro",
+        "Netherlands",
+        "Norway",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Russia",
+        "Serbia",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Turkey",
+        "Ukraine",
+        "United Kingdom"
+      ],
+      "count": 42,
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.01,
+          "currency": "EUR",
+          "retail": 3.03
+        },
+        {
+          "gb": 2,
+          "days": 10,
+          "price": 1.89,
+          "currency": "EUR",
+          "retail": 5.67
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.36,
+          "currency": "EUR",
+          "retail": 7.08
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.76,
+          "currency": "EUR",
+          "retail": 11.28
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 6.53,
+          "currency": "EUR",
+          "retail": 19.59
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 11.21,
+          "currency": "EUR",
+          "retail": 33.63
+        },
+        {
+          "gb": 50,
+          "days": 30,
+          "price": 24.02,
+          "currency": "EUR",
+          "retail": 72.06
+        }
+      ]
+    },
+    "North America": {
+      "countries": [
+        "United States",
+        "Mexico",
+        "Canada",
+        "Costa Rica",
+        "Dominican Republic",
+        "El Salvador"
+      ],
+      "count": 6,
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.05,
+          "currency": "EUR",
+          "retail": 6.15
+        },
+        {
+          "gb": 2,
+          "days": 10,
+          "price": 3.75,
+          "currency": "EUR",
+          "retail": 11.25
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.35,
+          "currency": "EUR",
+          "retail": 16.05
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 8.55,
+          "currency": "EUR",
+          "retail": 25.65
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 15.55,
+          "currency": "EUR",
+          "retail": 46.65
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 26.95,
+          "currency": "EUR",
+          "retail": 80.85
+        }
+      ]
+    },
+    "Latin America": {
+      "countries": [
+        "Argentina",
+        "Brazil",
+        "Chile",
+        "Colombia",
+        "Costa Rica",
+        "Ecuador",
+        "El Salvador",
+        "Mexico",
+        "Peru",
+        "Uruguay"
+      ],
+      "count": 10,
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.84,
+          "currency": "EUR",
+          "retail": 8.52
+        },
+        {
+          "gb": 2,
+          "days": 10,
+          "price": 5.24,
+          "currency": "EUR",
+          "retail": 15.72
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 7.23,
+          "currency": "EUR",
+          "retail": 21.69
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 11.73,
+          "currency": "EUR",
+          "retail": 35.19
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 21.29,
+          "currency": "EUR",
+          "retail": 63.87
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 38.02,
+          "currency": "EUR",
+          "retail": 114.06
+        }
+      ]
+    },
+    "Caribbean": {
+      "countries": [
+        "Bahamas",
+        "British Virgin Islands",
+        "Guyana",
+        "Jamaica",
+        "Netherlands Antilles",
+        "Suriname",
+        "Trinidad & Tobago"
+      ],
+      "count": 7,
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 7.94,
+          "currency": "EUR",
+          "retail": 23.82
+        },
+        {
+          "gb": 2,
+          "days": 10,
+          "price": 15.88,
+          "currency": "EUR",
+          "retail": 47.64
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 23.82,
+          "currency": "EUR",
+          "retail": 71.46
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 31.29,
+          "currency": "EUR",
+          "retail": 93.87
+        }
+      ]
+    },
+    "Asia": {
+      "countries": [
+        "Armenia",
+        "Bangladesh",
+        "Cypar",
+        "Georgia",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Japan",
+        "Kazakhstan",
+        "Kyrgyzstan",
+        "Malaysia",
+        "Pakistan",
+        "Philippines",
+        "Singapore",
+        "South Korea",
+        "Sri Lanka",
+        "Taiwan",
+        "Thailand",
+        "Turkey",
+        "Viet Nam"
+      ],
+      "count": 20,
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.08,
+          "currency": "EUR",
+          "retail": 6.24
+        },
+        {
+          "gb": 2,
+          "days": 10,
+          "price": 4.04,
+          "currency": "EUR",
+          "retail": 12.12
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.93,
+          "currency": "EUR",
+          "retail": 17.79
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 9.36,
+          "currency": "EUR",
+          "retail": 28.08
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 17.68,
+          "currency": "EUR",
+          "retail": 53.04
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 33.28,
+          "currency": "EUR",
+          "retail": 99.84
+        }
+      ]
+    },
+    "Africa": {
+      "countries": [
+        "Algeria",
+        "Botswana",
+        "Burkina Faso",
+        "Cameroon",
+        "Central African Republic",
+        "Democratic Republic of Congo",
+        "Egypt",
+        "Ghana",
+        "Guinea",
+        "Guinea-Bissau",
+        "Ivory Coast",
+        "Liberia",
+        "Madagascar",
+        "Mali",
+        "Mauritania",
+        "Nigeria",
+        "Senegal",
+        "Sierra Leone",
+        "South Africa",
+        "Morocco",
+        "Mozambique",
+        "Reunion",
+        "Tanzania",
+        "Tunisia"
+      ],
+      "count": 24,
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 5.78,
+          "currency": "EUR",
+          "retail": 17.34
+        },
+        {
+          "gb": 2,
+          "days": 10,
+          "price": 11.09,
+          "currency": "EUR",
+          "retail": 33.27
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 15.5,
+          "currency": "EUR",
+          "retail": 46.5
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 25.53,
+          "currency": "EUR",
+          "retail": 76.59
+        }
+      ]
+    },
+    "Oceania": {
+      "countries": [
+        "Australia",
+        "New Zealand"
+      ],
+      "count": 2,
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 1.39,
+          "currency": "EUR",
+          "retail": 4.17
+        },
+        {
+          "gb": 2,
+          "days": 10,
+          "price": 2.08,
+          "currency": "EUR",
+          "retail": 6.24
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 2.67,
+          "currency": "EUR",
+          "retail": 8.01
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 3.82,
+          "currency": "EUR",
+          "retail": 11.46
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 6.34,
+          "currency": "EUR",
+          "retail": 19.02
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 10.03,
+          "currency": "EUR",
+          "retail": 30.09
+        }
+      ]
+    },
+    "Middle East": {
+      "countries": [
+        "Bahrain",
+        "Iraq",
+        "Israel",
+        "Cypar",
+        "Jordan",
+        "Kuwait",
+        "Oman",
+        "Saudi Arabia"
+      ],
+      "count": 8,
+      "plans": [
+        {
+          "gb": 1,
+          "days": 7,
+          "price": 2.27,
+          "currency": "EUR",
+          "retail": 6.81
+        },
+        {
+          "gb": 2,
+          "days": 10,
+          "price": 4.08,
+          "currency": "EUR",
+          "retail": 12.24
+        },
+        {
+          "gb": 3,
+          "days": 15,
+          "price": 5.73,
+          "currency": "EUR",
+          "retail": 17.19
+        },
+        {
+          "gb": 5,
+          "days": 30,
+          "price": 8.53,
+          "currency": "EUR",
+          "retail": 25.59
+        },
+        {
+          "gb": 10,
+          "days": 30,
+          "price": 15.49,
+          "currency": "EUR",
+          "retail": 46.47
+        },
+        {
+          "gb": 20,
+          "days": 30,
+          "price": 27.92,
+          "currency": "EUR",
+          "retail": 83.76
+        }
+      ]
+    }
+  }
+}
