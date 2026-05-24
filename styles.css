@@ -1,0 +1,305 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* Emerald Prestige — deep emerald + rich gold premium theme */
+:root,
+.dark {
+  --radius: 1.25rem;
+
+  /* Core surfaces — deep emerald black */
+  --background: oklch(0.13 0.035 165);         /* #061a16 emerald black */
+  --foreground: oklch(0.95 0.02 95);           /* #f5f0e0 warm cream */
+  --card: oklch(0.20 0.05 165);                /* #0a2a23 emerald */
+  --card-foreground: oklch(0.95 0.02 95);
+  --popover: oklch(0.20 0.05 165);
+  --popover-foreground: oklch(0.95 0.02 95);
+
+  /* Rich gold primary */
+  --primary: oklch(0.80 0.14 85);              /* #d4a83a rich gold */
+  --primary-foreground: oklch(0.13 0.035 165);
+  --secondary: oklch(0.26 0.055 165);
+  --secondary-foreground: oklch(0.95 0.02 95);
+
+  --muted: oklch(0.23 0.05 165);
+  --muted-foreground: oklch(0.74 0.02 90);
+  --accent: oklch(0.90 0.10 88);               /* lighter gold accent */
+  --accent-foreground: oklch(0.13 0.035 165);
+
+  --destructive: oklch(0.62 0.22 27);
+  --destructive-foreground: oklch(0.95 0.02 95);
+
+  --border: oklch(0.80 0.14 85 / 14%);         /* gold tinted border */
+  --input: oklch(1 0 0 / 8%);
+  --ring: oklch(0.80 0.14 85);
+
+  --chart-1: oklch(0.80 0.14 85);
+  --chart-2: oklch(0.90 0.10 88);
+  --chart-3: oklch(0.60 0.12 165);
+  --chart-4: oklch(0.40 0.08 165);
+  --chart-5: oklch(0.28 0.055 165);
+
+  --sidebar: oklch(0.13 0.035 165);
+  --sidebar-foreground: oklch(0.95 0.02 95);
+  --sidebar-primary: oklch(0.80 0.14 85);
+  --sidebar-primary-foreground: oklch(0.13 0.035 165);
+  --sidebar-accent: oklch(0.26 0.055 165);
+  --sidebar-accent-foreground: oklch(0.95 0.02 95);
+  --sidebar-border: oklch(0.80 0.14 85 / 14%);
+  --sidebar-ring: oklch(0.80 0.14 85);
+}
+
+@theme inline {
+  --font-sans: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html, body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: "Fraunces", ui-serif, Georgia, serif;
+    font-feature-settings: "ss01", "ss02";
+    letter-spacing: -0.02em;
+  }
+}
+
+.font-display {
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+}
+
+/* Rich gold gradient text utility */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f5e9b8 0%, #e8c659 45%, #b88a2a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #f5e9b8 0%, #e8c659 45%, #b88a2a 100%);
+}
+
+.ring-gold {
+  box-shadow: 0 0 0 1px rgba(232, 198, 89, 0.28), 0 20px 60px -20px rgba(232, 198, 89, 0.45);
+}
+
+.noise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(201,168,76,0.06) 1px, transparent 1px);
+  background-size: 3px 3px;
+  opacity: 0.4;
+}
+
+/* Rotating globe */
+@keyframes globe-spin {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+@keyframes globe-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+.globe-spin {
+  animation: globe-spin 32s linear infinite;
+  transform-style: preserve-3d;
+}
+.globe-float {
+  animation: globe-float 6s ease-in-out infinite;
+}
+@keyframes ping-gold {
+  0% { transform: scale(1); opacity: 0.9; }
+  80%, 100% { transform: scale(2.4); opacity: 0; }
+}
+.ping-gold::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: #f0d78c;
+  animation: ping-gold 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* Reveal-on-scroll — visible by default, animates in on load.
+   IntersectionObserver may add `.in` for staggered scroll reveal, but
+   missing JS / SSR / Suspense must never leave content invisible. */
+.reveal {
+  opacity: 1;
+  transform: translateY(0);
+  animation: reveal-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+@keyframes reveal-in {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.crisp-media {
+  image-rendering: auto;
+  filter: contrast(1.04) saturate(1.06) brightness(1.03);
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+/* Marquee */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee 40s linear infinite;
+}
+
+/* Shimmer for skeletons */
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
+
+/* Rising gold particles */
+@keyframes particle-rise {
+  0%   { transform: translateY(0) scale(1);    opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { transform: translateY(-110vh) scale(0.6); opacity: 0; }
+}
+.particle-rise {
+  animation-name: particle-rise;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* ============================================================
+   RTL support
+   The <html dir="rtl"> attribute is toggled by i18n.tsx when an
+   RTL language (e.g. ar) is selected. Below we mirror common
+   physical-direction utilities so existing components flip
+   automatically without per-component refactors.
+   ============================================================ */
+[dir="rtl"] body { text-align: right; }
+
+/* Flip flex/grid row order so visual order matches reading order */
+[dir="rtl"] .flex-row { flex-direction: row-reverse; }
+[dir="rtl"] .flex:not(.flex-col):not(.flex-col-reverse):not(.flex-row-reverse) {
+  flex-direction: row-reverse;
+}
+[dir="rtl"] .inline-flex:not(.flex-col):not(.flex-col-reverse):not(.flex-row-reverse) {
+  flex-direction: row-reverse;
+}
+
+/* Text alignment */
+[dir="rtl"] .text-left  { text-align: right; }
+[dir="rtl"] .text-right { text-align: left; }
+
+/* Mirror marquee so it scrolls the natural RTL direction */
+[dir="rtl"] .marquee-track {
+  animation-direction: reverse;
+}
+
+/* Icons that imply direction (arrows, chevrons) — flip them */
+[dir="rtl"] .lucide-arrow-right,
+[dir="rtl"] .lucide-arrow-left,
+[dir="rtl"] .lucide-chevron-right,
+[dir="rtl"] .lucide-chevron-left,
+[dir="rtl"] .lucide-chevrons-right,
+[dir="rtl"] .lucide-chevrons-left,
+[dir="rtl"] .lucide-move-right,
+[dir="rtl"] .lucide-move-left,
+[dir="rtl"] .lucide-arrow-up-right,
+[dir="rtl"] .lucide-arrow-down-right {
+  transform: scaleX(-1);
+}
+
+/* Inline arrow glyphs used in CTAs ("Kupi eSIM →") */
+[dir="rtl"] .rtl-flip-arrow { display: inline-block; transform: scaleX(-1); }
+
+/* Borders that mark a side (e.g. left accent borders) */
+[dir="rtl"] .border-l { border-left: 0; border-right-width: 1px; }
+[dir="rtl"] .border-r { border-right: 0; border-left-width: 1px; }
+[dir="rtl"] .rounded-l-none { border-top-left-radius: 0; border-bottom-left-radius: 0; border-top-right-radius: var(--radius); border-bottom-right-radius: var(--radius); }
+[dir="rtl"] .rounded-r-none { border-top-right-radius: 0; border-bottom-right-radius: 0; border-top-left-radius: var(--radius); border-bottom-left-radius: var(--radius); }
+
+/* Arabic font stack — keep display font but fall back to a system Arabic face */
+[dir="rtl"] {
+  font-family: "SF Arabic", "Noto Sans Arabic", "Geeza Pro", system-ui, sans-serif;
+}
+[dir="rtl"] .font-display {
+  font-family: "SF Arabic", "Noto Naskh Arabic", "Amiri", Georgia, serif;
+  letter-spacing: 0;
+}
+
+/* Slightly looser line-height for Arabic glyphs */
+[dir="rtl"] p, [dir="rtl"] li { line-height: 1.8; }
